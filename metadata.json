@@ -1,0 +1,6 @@
+{
+  "name": "Promit Poronjoy Surjo — Portfolio",
+  "description": "Permanent digital identity, interactive 3D portfolio, academic timeline, resume, and content management platform for Promit Poronjoy Surjo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
